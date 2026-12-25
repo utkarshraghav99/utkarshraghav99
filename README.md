@@ -8,6 +8,10 @@ I work on **AWS to Google Cloud migrations**, Kubernetes deployments and release
 
 My independent labs use a small pricing API to test that scenario. During a [migration](https://github.com/utkarshraghav99/aws-to-gcp-kubernetes-migration/blob/main/cutover.py), the client checks the serving site and the price as traffic rises from **10% to 50% to 100%**. During a [release](https://github.com/utkarshraghav99/deployment-readiness-automation/blob/main/release.py), a wrong price triggers a rollback and a second check of the restored service.
 
+## Kubernetes FinOps
+
+[CPU request review](./kube-finops) compares Kubernetes requests with seven days of Prometheus usage. Run the Python demo to see which container could release 740m of reserved CPU and which needs a capacity check.
+
 ## Selected projects
 
 | Project | What GitHub Actions tests | Latest run |
